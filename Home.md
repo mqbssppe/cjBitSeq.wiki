@@ -40,7 +40,7 @@ In order to compute the alignment probabilities (`.prob` files) it is required t
 
 ### Main call
 
-Assuming that rjBitSeq is compiled from source and that its binaries are included in your `$PATH` variable, the following command wraps all necessary functions:
+Assuming that cjBitSeq is compiled from source and that its binaries are included in your `$PATH` variable, the following command wraps all necessary functions:
 
     cjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
