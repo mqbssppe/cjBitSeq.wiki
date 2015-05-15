@@ -20,7 +20,7 @@ In order to successfully install the cjBitSeq pipeline, the following software i
 
 [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install cjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`. The `g++` GNU compiler should be also available on your system.
 
-Make sure that all cjBitSeq are included in your $PATH variable by running the command:
+Make sure that all cjBitSeq binaries are included in your $PATH variable by running the command:
 
     PATH=$PATH:/full-path-to-cjBitSeq-directory/
 
