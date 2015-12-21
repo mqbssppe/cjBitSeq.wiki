@@ -63,10 +63,17 @@ Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparall
 
 A description of the output printed on the screen is given [here](https://github.com/mqbssppe/cjBitSeq/wiki/Checking-the-installation#printed-output). An example of a downstream analysis including mapping of reads, computation of alignment probabilities and running the rjMCMC algorithm is given [here](https://github.com/mqbssppe/cjBitSeq/wiki/Example).
 
-### Extra features
+## Extra features
+
+### Reversible Jump MCMC sampler
 
 A reversible jump MCMC sampler also available. The main call for the rj sampler is the following:
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
 The output is similar to the one arising from the cjBitSeq command.
+
+### cjBitSeq for Differential Transcript Usage
+
+cjBitSeq also supports inference for Differential Transcript Usage (DTU). DTU referes to changes at the within gene relative expression levels. Detailed documentation will follow soon.
+
