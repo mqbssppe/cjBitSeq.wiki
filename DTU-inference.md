@@ -37,6 +37,8 @@ The fasta file should contain the transcript names at the header section before 
 
     2L    protein_coding  stop_codon      8608    8610    .       +       0        gene_id "FBgn0031208"; transcript_id "FBtr0300689"; exon_number "2"; gene_name "CG11023"; gene_biotype "protein_coding"; transcript_name "CG11023-RB";
 
+Note that the `transcript_id` of gtf file should match the name of the corresponding transcript in the fasta file.
+
 ## Running the algorithm
 
 Assuming that cjBitSeq is compiled from source and that its binaries are included in your `$PATH` variable, the following command wraps all necessary functions:
