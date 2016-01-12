@@ -68,5 +68,5 @@ Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparall
    * `geneName`: gene name as provided in the `gene_id` section of the gtf file.
    * `trName`: transcript name as provided in the `transcript_id` section of the gtf file.
    * `ProbDE`: raw transcript-level posterior probability of DTU.
-   * `theta`: posterior mean estimate of relative transcript expression for condition A.
-   * `w`: posterior mean estimate of relative transcript expression for condition B.
+   * `theta`: posterior mean estimate of relative within gene transcript expression for condition A.
+   * `w`: posterior mean estimate of relative within gene transcript expression for condition B.
