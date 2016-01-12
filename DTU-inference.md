@@ -9,7 +9,7 @@ The pipeline of cjBitSeq for the problem of DTU consists of a pre-processing ste
 
 Locate the file `prepareAnnotationForcjBitSeq.R` which is part of the cjBitSeq installation and run the following command from the terminal:
 
-`R CMD BATCH '--args fastaFile gtfFile geneToTrFile' prepareAnnotationForcjBitSeq.R`
+`R CMD BATCH '--args fastaFile gtfFile geneToTrFile' full_path_to/prepareAnnotationForcjBitSeq.R`
 
 where:
 
