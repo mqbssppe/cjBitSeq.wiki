@@ -44,7 +44,7 @@ Assuming that cjBitSeq is compiled from source and that its binaries are include
 
     cjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
-Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparallel` shell tool.
+Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparallel` shell tool. Note that in the previous command an argument contained in the symbols <> denotes input that should be defined by the user. 
 
 ### Input notation: 
 
@@ -75,5 +75,5 @@ The output is similar to the one arising from the cjBitSeq command.
 
 ### cjBitSeq for Differential Transcript Usage
 
-cjBitSeq also supports inference for Differential Transcript Usage (DTU). DTU referes to changes at the within gene relative expression levels. [Link to DTU documentation.](https://github.com/mqbssppe/cjBitSeq/wiki/DTU-inference)
+cjBitSeq also supports inference for Differential Transcript Usage (DTU). DTU refers to changes at the within gene relative expression levels. [Link to DTU documentation.](https://github.com/mqbssppe/cjBitSeq/wiki/DTU-inference)
 
