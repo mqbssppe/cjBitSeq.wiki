@@ -31,12 +31,6 @@ The fasta file should contain the transcript names at the header section before 
 
     2L    protein_coding  start_codon     7680    7682    .       +       0        gene_id "FBgn0031208"; transcript_id "FBtr0300689"; exon_number "1"; gene_name "CG11023"; gene_biotype "protein_coding"; transcript_name "CG11023-RB";
 
-    2L    protein_coding  exon    8193    9484    .       +       .        gene_id "FBgn0031208"; transcript_id "FBtr0300689"; exon_number "2"; gene_name "CG11023"; gene_biotype "protein_coding"; transcript_name "CG11023-RB"; exon_id "FBgn0031208:3";
-
-    2L    protein_coding  CDS     8193    8607    .       +       1        gene_id "FBgn0031208"; transcript_id "FBtr0300689"; exon_number "2"; gene_name "CG11023"; gene_biotype "protein_coding"; transcript_name "CG11023-RB"; protein_id "FBpp0289913";
-
-    2L    protein_coding  stop_codon      8608    8610    .       +       0        gene_id "FBgn0031208"; transcript_id "FBtr0300689"; exon_number "2"; gene_name "CG11023"; gene_biotype "protein_coding"; transcript_name "CG11023-RB";
-
 Note that the `transcript_id` of gtf file should match the name of the corresponding transcript in the fasta file.
 
 ## Running the algorithm
