@@ -75,5 +75,5 @@ The output is similar to the one arising from the cjBitSeq command.
 
 ### cjBitSeq for Differential Transcript Usage
 
-cjBitSeq also supports inference for Differential Transcript Usage (DTU). DTU referes to changes at the within gene relative expression levels. Detailed documentation will follow soon.
+cjBitSeq also supports inference for Differential Transcript Usage (DTU). DTU referes to changes at the within gene relative expression levels. [Link to DTU documentation.](https://github.com/mqbssppe/cjBitSeq/wiki/DTU-inference)
 
