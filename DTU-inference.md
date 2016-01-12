@@ -19,7 +19,7 @@ where:
 
 It is to be noted that this step should be only ran once for a given annotation. Then for subsequent runs with different data but the same annotation, the same `geneToTrFile` can be used at the main call of cjBitSeq. 
 
-The fasta file should contain the transcript names at the header section before the transcript sequence the gtf file should contain an entry named 'gene_id' with the gene names and an entry named 'transcript_id' with the transcript names, as shown below.
+The fasta file should contain the transcript names at the header section before each transcript sequence. The gtf file should contain an entry named 'gene_id' with the gene names and an entry named 'transcript_id' with the transcript names, as shown below.
 
 ### FASTA File header format example:
     >20 FBtr0300689 2L+ 7529-8116,8193-9484
