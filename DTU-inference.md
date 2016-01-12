@@ -62,3 +62,11 @@ Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparall
   * `FDRraw`: FDR adjusted values of raw posterior probabilities.
   * `Pswitching`: posterior probability of switching event per gene
   * `GeneProbDE`: The raw gene-level probability of DTU per gene.
+
+### Supplementary output files
+ * `transcriptLevelEstimates.txt`: this file summarized the transcript-level estimates. Important fields:
+   * `geneName`: gene name as provided in the `gene_id` section of the gtf file.
+   * `trName`: transcript name as provided in the `transcript_id` section of the gtf file.
+   * `ProbDE`: raw transcript-level posterior probability of DTU.
+   * `theta`: posterior mean estimate of relative transcript expression for condition A.
+   * `w`: posterior mean estimate of relative transcript expression for condition B.
