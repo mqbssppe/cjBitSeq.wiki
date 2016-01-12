@@ -6,7 +6,7 @@ The pipeline of cjBitSeq for the problem of DTU consists of a pre-processing ste
 
 ## Annotation pre-processing step
 
-Locate the file `prepareAnnotationForcjBitSeq.R` of the installation and run the following command from the terminal:
+Locate the file `prepareAnnotationForcjBitSeq.R` which is part of the cjBitSeq installation and run the following command from the terminal:
 
 `R CMD BATCH '--args fastaFile gtfFile outputFile' prepareAnnotationForcjBitSeq.R`
 
@@ -16,7 +16,7 @@ where:
 * `gtfFile`     : the full path to a valid gtf file for the specific annotation.
 * `outputFile`  : output file containing the gene - transcript information for cjBitSeq.
 
-It is to be noted that this step should be only ran once for a given annotation. The fasta file should contain the transcript names at the header section before the transcript sequence the gtf file should contain an entry named 'gene_id' with the gene names and an entry named 'transcript_id' with the transcript names, as shown below.
+It is to be noted that this step should be only ran once for a given annotation. Then for subsequent runs with different data but the same annotation, the same `outputFile` can be used at the main call of cjBitSeq. The fasta file should contain the transcript names at the header section before the transcript sequence the gtf file should contain an entry named 'gene_id' with the gene names and an entry named 'transcript_id' with the transcript names, as shown below.
 
 ### FASTA File header format example:
     >20 FBtr0300689 2L+ 7529-8116,8193-9484
