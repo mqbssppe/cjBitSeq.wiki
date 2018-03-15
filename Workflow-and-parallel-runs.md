@@ -1,6 +1,7 @@
 The overall workflow is summarized at the following Figure.
 
-![General work-flow of the algorithm](https://dl.dropboxusercontent.com/u/78840230/pipe.png)
+![General work-flow of the algorithm](https://github.com/mqbssppe/cjBitSeq/blob/master/img/pipe.png)
+
 
 At first, the short reads (.fastq files) for each condition (A and B) are mapped to the reference transcriptome using `bowtie`. The alignments (.sam files) are pre-processed using the `parseAlignment` command of BitSeq in order to compute the alignment probabilities for each read (.prob files). These files are used as the input of the proposed algorithm in order to:
 
