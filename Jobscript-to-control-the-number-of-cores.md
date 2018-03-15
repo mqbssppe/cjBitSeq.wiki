@@ -12,7 +12,8 @@ cjBitSeq outputDir A1.prob A2.prob C B1.prob B2.prob
 The user should **not** use `OMP_NUM_THREADS` in order to define the number of cores, i.e:
 
 **Jobscript 2: (Bad practice)**
-```#$ -pe smp.pe 12
+```
+#$ -pe smp.pe 12
 #!/bin/bash
 export OMP_NUM_THREADS=$NSLOTS
 cjBitSeq outputDir A1.prob A2.prob C B1.prob B2.prob
