@@ -14,7 +14,7 @@ cjBitSeq [1] implements a Bayesian model selection approach in order to simultan
 # Required software and installation (LINUX)
 
 In order to successfully install the cjBitSeq pipeline, the following software is required:
-* [Boost](http://www.boost.org/) (C++ libraries: [how to install](http://www.boost.org/doc/libs/1_58_0/doc/html/bbv2/installation.html))
+* [Boost](http://www.boost.org/) (C++ libraries: [how to install](http://www.boost.org/doc/libs/1_58_0/doc/html/bbv2/installation.html)). Alternatively, for Ubuntu installations the easiest way is to open a terminal and type `sudo apt-get install libboost-dev`.
 * [BitSeq](https://github.com/BitSeq/BitSeq)
 * `R` (version >= 3.0.2)
 * `R` libraries: [`Matrix`](http://cran.r-project.org/web/packages/Matrix/index.html), [`foreach`](http://cran.r-project.org/web/packages/foreach/index.html), [`doMC`](http://cran.r-project.org/web/packages/doMC/index.html)
